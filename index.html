@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Tree Python — Verdant</title>
+<meta name="description" content="A portrait of the green tree python, Morelia viridis: the emerald ambush of the rainforest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<div class="pin" id="top">
+<header class="hero">
+  <div class="stage" aria-hidden="true">
+    <!-- World: everything that scrolls away. The photo continues downward into the jungle. -->
+    <div class="world">
+      <img class="stage__below" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/bced09c5-dd6a-4ff9-9176-7dd26bf2098e.jpg" alt="">
+      <img class="stage__wide" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/f01ff3a2-2063-462c-88cb-159de4fc7bf0.jpg" alt="">
+      <img class="stage__img stage__plate" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/a56d91ae-cf47-4646-a461-de207b5c5ff3.jpg" alt="">
+      <div class="stage__hole"><img class="stage__img stage__img--base" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/cb5ef6ec-dc54-49d6-a924-b8cf00944a78.jpg" alt=""></div>
+      <!-- Rest: the untouched photo, shown while the page is at the top so the hero is exactly as designed. -->
+      <div class="stage__rest">
+        <img class="stage__wide" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/f01ff3a2-2063-462c-88cb-159de4fc7bf0.jpg" alt="">
+        <img class="stage__img stage__img--base" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/cb5ef6ec-dc54-49d6-a924-b8cf00944a78.jpg" alt="">
+      </div>
+      <div class="word"><span>S</span><span>N</span><span>A</span><span>K</span><span>E</span></div>
+      <div class="word word--clean"><span>S</span><span>N</span><span>A</span><span>K</span><span>E</span></div>
+      <svg class="stage__patch" viewBox="0 0 2336 1744" preserveAspectRatio="none">
+        <image href="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/89104d61-6885-4f54-9503-77e34dde7f1a.jpg" x="1095" y="1270" width="200" height="260" mask="url(#tongue-hole)"/>
+      </svg>
+    </div>
+    <!-- Rider: head and neck. Stays in view while the world scrolls past behind it. -->
+    <div class="rider">
+      <img class="stage__img stage__img--head" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/cb5ef6ec-dc54-49d6-a924-b8cf00944a78.jpg" alt="">
+      <!-- Skin: head with a long, sharp neck on its own layer. Drawn in strips so the neck can bend while scrolling. -->
+      <canvas class="rider__skin" data-src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/7a63fd57-dd3f-4a6a-91b3-6adbc8c0eaf0.png"></canvas>
+      <!-- Eyes: the only moving part. Coordinates are in photo pixels. -->
+      <svg class="stage__eyes" viewBox="0 0 2336 1744" preserveAspectRatio="none">
+        <defs>
+          <clipPath id="eye-l"><path d="M941.5 857.5 Q951 851 961.0 856.5 Q971 862 979.5 874.5 Q988 887 994.5 902.0 Q1001 917 1001.5 932.0 Q1002 947 997.0 960.5 Q992 974 981.5 980.0 Q971 986 958.0 984.0 Q945 982 934.5 970.0 Q924 958 919.5 940.5 Q915 923 917.0 906.0 Q919 889 925.5 876.5 Q932 864 941.5 857.5Z"/></clipPath>
+          <clipPath id="eye-r"><path d="M1394.0 856.5 Q1401 851 1411.5 858.5 Q1422 866 1429.0 879.5 Q1436 893 1438.0 910.0 Q1440 927 1436.0 942.5 Q1432 958 1423.5 968.5 Q1415 979 1401.5 982.0 Q1388 985 1379.0 979.5 Q1370 974 1365.0 960.5 Q1360 947 1361.0 932.0 Q1362 917 1367.0 902.0 Q1372 887 1379.5 874.5 Q1387 862 1394.0 856.5Z"/></clipPath>
+          <filter id="pupil-soft" x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="0.9"/></filter>
+          <filter id="eye-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+          <filter id="tongue-feather" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+          <filter id="tongue-edge" x="-20%" y="-5%" width="140%" height="110%"><feGaussianBlur stdDeviation="0.5"/></filter>
+          <mask id="tongue-hole" maskUnits="userSpaceOnUse" x="1095" y="1270" width="200" height="260"><polygon points="1177.5,1284 1210,1284 1206.8,1320 1205,1345 1203,1365 1208.8,1390 1222,1418 1220,1417.5 1205,1392.5 1198.8,1375 1194.5,1356 1191,1356 1186,1375 1177.5,1392.5 1165,1415.5 1163,1414.5 1174.5,1390 1182,1366 1181,1345 1177.5,1320" fill="#fff" stroke="#fff" stroke-width="13" stroke-linejoin="round" filter="url(#tongue-feather)"/></mask>
+          <mask id="tongue-shape" maskUnits="userSpaceOnUse" x="1095" y="1270" width="200" height="260"><polygon points="1177.5,1284 1210,1284 1206.8,1320 1205,1345 1203,1365 1208.8,1390 1222,1418 1220,1417.5 1205,1392.5 1198.8,1375 1194.5,1356 1191,1356 1186,1375 1177.5,1392.5 1165,1415.5 1163,1414.5 1174.5,1390 1182,1366 1181,1345 1177.5,1320" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" filter="url(#tongue-edge)"/></mask>
+        </defs>
+        <g clip-path="url(#eye-l)">
+          <g class="eye" data-cx="958" data-cy="920" data-tilt="9" transform="translate(958 920)">
+            <path class="pupil" d="M0 -40 Q13 0 0 40 Q-13 0 0 -40Z" fill="#0b0a05" filter="url(#pupil-soft)" transform="rotate(9)"/>
+          </g>
+          <path d="M941.5 857.5 Q951 851 961.0 856.5 Q971 862 979.5 874.5 Q988 887 994.5 902.0 Q1001 917 1001.5 932.0 Q1002 947 997.0 960.5 Q992 974 981.5 980.0 Q971 986 958.0 984.0 Q945 982 934.5 970.0 Q924 958 919.5 940.5 Q915 923 917.0 906.0 Q919 889 925.5 876.5 Q932 864 941.5 857.5Z" fill="none" stroke="#1a1402" stroke-opacity=".55" stroke-width="12" filter="url(#eye-soft)"/>
+        </g>
+        <g clip-path="url(#eye-r)">
+          <g class="eye" data-cx="1400" data-cy="920" data-tilt="-9" transform="translate(1400 920)">
+            <path class="pupil" d="M0 -40 Q13 0 0 40 Q-13 0 0 -40Z" fill="#0b0a05" filter="url(#pupil-soft)" transform="rotate(-9)"/>
+          </g>
+          <path d="M1394.0 856.5 Q1401 851 1411.5 858.5 Q1422 866 1429.0 879.5 Q1436 893 1438.0 910.0 Q1440 927 1436.0 942.5 Q1432 958 1423.5 968.5 Q1415 979 1401.5 982.0 Q1388 985 1379.0 979.5 Q1370 974 1365.0 960.5 Q1360 947 1361.0 932.0 Q1362 917 1367.0 902.0 Q1372 887 1379.5 874.5 Q1387 862 1394.0 856.5Z" fill="none" stroke="#1a1402" stroke-opacity=".55" stroke-width="12" filter="url(#eye-soft)"/>
+        </g>
+        <!-- Tongue: a tongue-less patch of the photo covers the tongue, and the tongue itself is a separate layer that flicks. -->
+        <image href="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/89104d61-6885-4f54-9503-77e34dde7f1a.jpg" x="1095" y="1270" width="200" height="260" mask="url(#tongue-hole)"/>
+        <ellipse cx="1193.5" cy="1287" rx="9" ry="4.5" fill="#0c0603" filter="url(#tongue-edge)"/>
+        <g class="tongue">
+          <image href="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/e4cc495f-b289-4779-9e77-673700c5d8a9.jpg" x="1095" y="1270" width="200" height="260" mask="url(#tongue-shape)"/>
+        </g>
+      </svg>
+    </div>
+    <img class="stage__front" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/71beadec-89f9-4724-bb0a-5988590c5282.png" alt="">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Verdant — home">
+      <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M5 22c6 0 5-8 9-12s8-3 9-5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+      <span>Verdant</span>
+    </a>
+    <ul class="nav__links" id="menu">
+      <li><a href="#top" aria-current="page">Home</a></li>
+      <li><a href="#anatomy">Anatomy</a></li>
+      <li><a href="#colors">Colors</a></li>
+      <li><a href="#habitat">Habitat</a></li>
+    </ul>
+    <div class="nav__right">
+      <a class="pill" href="#profile">Explore<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V2M3 7l5-5 5 5"/></svg></a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </nav>
+
+  <h1 class="sr-only">Snake — the green tree python, Morelia viridis</h1>
+
+  <div class="rail rail--left" aria-hidden="true">
+    <span>Morelia viridis</span><i></i><span>5°32′ S · 141°18′ E</span>
+  </div>
+
+  <ol class="rail rail--right" aria-label="Sections">
+    <li class="is-active"><a href="#top">01</a></li>
+    <li><a href="#profile">02</a></li>
+    <li><a href="#anatomy">03</a></li>
+    <li><a href="#colors">04</a></li>
+    <li><a href="#habitat">05</a></li>
+  </ol>
+
+  <p class="hero__lede">
+    <span class="hero__copy"><strong>Green tree python.</strong> A non-venomous constrictor that spends its entire life in the canopy of New Guinea — coiled over a branch and perfectly still until night falls.</span>
+    <span class="scroll-cue" aria-hidden="true"></span>
+  </p>
+  <div class="veil" aria-hidden="true"></div>
+  <section class="grip" id="grip" aria-label="Grip">
+    <div class="grip__text">
+      <p class="eyebrow"><b>02</b> Grip</p>
+      <h2 class="grip__title">Built to<br>hold <span>on.</span></h2>
+      <p class="body">A prehensile tail and over three hundred vertebrae keep it anchored to the branch for days.</p>
+    </div>
+    <dl class="grip__facts">
+      <div><dd>300+</dd><dt>vertebrae</dt></div>
+      <div><dd>1.8 m</dd><dt>adult length</dt></div>
+    </dl>
+  </section>
+</header>
+</div>
+
+<main>
+
+<!-- ============ PROFIL ============ -->
+<section class="profil" id="profile">
+  <div class="profil__eye" aria-hidden="true">
+    <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/3f21c742-7d13-4f25-a8d0-fe79111b5487.jpg" alt="">
+    <svg viewBox="0 0 2336 1744" preserveAspectRatio="none">
+      <defs>
+        <clipPath id="jewel-iris"><path d="M825 890 Q835 800 950 715 Q1070 625 1180 625 Q1300 630 1410 690 Q1500 750 1520 840 Q1500 950 1440 1010 Q1340 1090 1220 1105 Q1100 1105 980 1060 Q850 990 825 890Z"/></clipPath>
+        <filter id="jewel-glow" x="-200%" y="-20%" width="500%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="jewel-edge" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="1.6"/></filter>
+      </defs>
+      <g clip-path="url(#jewel-iris)">
+        <g class="jewel" transform="translate(1177 860)">
+          <path d="M0 -195 C30 -90 36 -10 34 30 C30 110 12 160 0 195 C-12 160 -30 110 -34 30 C-36 -10 -30 -90 0 -195Z" fill="#b89c2c" stroke="#c9ae36" stroke-width="16" opacity=".75" filter="url(#jewel-glow)"/>
+          <path d="M0 -195 C30 -90 36 -10 34 30 C30 110 12 160 0 195 C-12 160 -30 110 -34 30 C-36 -10 -30 -90 0 -195Z" fill="#000" filter="url(#jewel-edge)"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap">
+    <p class="eyebrow"><b>03</b> Profile</p>
+    <h2 class="statement">It looks like a jewel someone left on a branch. That is the whole <span>point.</span></h2>
+    <div class="profil__grid">
+      <p class="body">
+        The green tree python does not hunt — it waits. By day it rests in its signature saddle coil, head set in the middle of its loops. By night it lowers its forebody toward the forest floor, anchored by its tail, ready to strike at anything warm that comes too close.
+      </p>
+      <dl class="facts">
+        <div><dt>Length</dt><dd>1.5–2<small> m</small></dd></div>
+        <div><dt>Lifespan</dt><dd>15–20<small> yrs</small></dd></div>
+        <div><dt>Elevation</dt><dd>0–2,000<small> m</small></dd></div>
+        <div><dt>Status (IUCN)</dt><dd>LC<small> least concern</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANATOMY ============ -->
+<section class="perch" id="anatomy">
+  <div class="perch__img" aria-hidden="true"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/0798cf48-1863-4dae-882a-0081722e182c.jpg" alt="" loading="lazy"></div>
+  <div class="wrap perch__wrap">
+    <div class="perch__text">
+      <p class="eyebrow"><b>04</b> Anatomy</p>
+      <h2 class="statement">Built to see heat in the <span>dark.</span></h2>
+    </div>
+    <ol class="features">
+      <li>
+        <span>A</span>
+        <div><h3>Heat pits</h3><p>The row of pits along the lips detects infrared radiation. The snake “sees” warm-blooded prey as a glowing outline — even in total darkness.</p></div>
+      </li>
+      <li>
+        <span>B</span>
+        <div><h3>Vertical pupil</h3><p>The pupil closes to a narrow slit in daylight and opens wide at night, so the eye works at both extremes.</p></div>
+      </li>
+      <li>
+        <span>C</span>
+        <div><h3>Prehensile tail</h3><p>The tail works as a fifth limb and an anchor. Juveniles wiggle the tip as a lure for lizards and frogs.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ FARVESKIFT ============ -->
+<section class="farve" id="colors">
+  <div class="farve__img" aria-hidden="true"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/d91da6da-2528-435d-9863-e67e8f99c7f9.jpg" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <div class="farve__text">
+      <p class="eyebrow"><b>05</b> Colors</p>
+      <h2 class="h2">Born <span class="sun">yellow.</span><br>Grown <span>green.</span></h2>
+      <p class="body">
+        Hatchlings emerge lemon yellow or brick red and live along the forest edge, where those colors hide them among dead leaves and clearings. At around six to twelve months they shift — scale by scale — into the adult green and move up into the dense canopy.
+      </p>
+      <div class="shift" role="img" aria-label="Color change from yellow at hatching to green after about 12 months">
+        <div class="shift__bar"></div>
+        <ul>
+          <li><b>0 mo.</b>Hatching</li>
+          <li><b>6 mo.</b>Shift begins</li>
+          <li><b>12 mo.</b>Fully green</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="habitat">
+  <div class="foot__top">
+    <img class="foot__bg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HXIZzHpnAbxOQ5UqWpImdWx6fb/5fbf262c-30cd-41b9-81a1-03f9288f10ce.jpg" alt="Moss-covered boulder in a rainforest stream with a green tree python resting on it" loading="lazy">
+    <div class="foot__shade" aria-hidden="true"></div>
+    <div class="wrap foot__cta">
+      <h2 class="foot__title">Join the canopy watch. Field notes from the rainforest.</h2>
+      <div class="foot__actions">
+        <form class="signup">
+          <input type="email" name="email" placeholder="E-mail" aria-label="E-mail address" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        </form>
+        <a class="foot__contact" href="mailto:hello@verdant.example">Contact us
+          <i><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="foot__panel">
+    <div class="wrap foot__grid">
+      <div class="foot__brand">
+        <a class="brand" href="#top" aria-label="Verdant — back to top">
+          <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M5 22c6 0 5-8 9-12s8-3 9-5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+          <span>Verdant</span>
+        </a>
+        <p>A field guide to the green tree python, <em>Morelia viridis</em> — from the canopy of New Guinea.</p>
+      </div>
+      <nav aria-label="Explore">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#anatomy">Anatomy</a></li>
+          <li><a href="#colors">Colors</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Field guide">
+        <h3>Field guide</h3>
+        <ul>
+          <li><a href="#profile">Species sheet</a></li>
+          <li><a href="#anatomy">Heat vision</a></li>
+          <li><a href="#colors">Color change</a></li>
+          <li><a href="#habitat">Range &amp; habitat</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@verdant.example">hello@verdant.example</a></li>
+          <li>Port Moresby, Papua New Guinea</li>
+          <li>5°32′ S · 141°18′ E</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap foot__legal">
+      <span>© 2026 Verdant</span>
+      <span>A design concept. Images generated with Higgsfield.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
